@@ -1,13 +1,13 @@
 {
-  "name": "prevu",
+  "name": "shipyard",
   "version": "0.1.0",
   "description": "Auto-serve dev previews for main branches and open GitHub PRs",
-  "main": "prevu.js",
+  "main": "shipyard.js",
   "bin": {
-    "prevu": "./prevu.js"
+    "shipyard": "./shipyard.js"
   },
   "scripts": {
-    "start": "node prevu.js"
+    "start": "node shipyard.js"
   },
   "keywords": ["preview", "dev", "github", "pr"],
   "license": "MIT"

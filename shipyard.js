@@ -13,7 +13,7 @@ const exec = promisify(execCb);
 // ---------------------------------------------------------------------------
 // Paths
 // ---------------------------------------------------------------------------
-const PREVU_DIR = path.join(os.homedir(), '.prevu');
+const PREVU_DIR = path.join(os.homedir(), '.shipyard');
 const CONFIG_PATH = path.join(PREVU_DIR, 'config.json');
 const STATE_PATH = path.join(PREVU_DIR, 'state.json');
 const WORKSPACES_DIR = path.join(PREVU_DIR, 'workspaces');
@@ -414,7 +414,7 @@ function dashboardHTML() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>prevu</title>
+<title>shipyard</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{background:#0d1117;color:#c9d1d9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;line-height:1.5}
@@ -473,7 +473,7 @@ a{color:#58a6ff;text-decoration:none}a:hover{text-decoration:underline}
 <body>
 
 <div class="header">
-  <div class="logo"><span>⚡</span> prevu</div>
+  <div class="logo"><span>⚡</span> shipyard</div>
   <div style="display:flex;gap:8px">
     <button class="btn btn-sm" onclick="triggerPoll()">🔄 Poll Now</button>
     <button class="btn btn-primary" onclick="openAddModal()">+ Add Repo</button>
@@ -879,7 +879,7 @@ const server = http.createServer(async (req, res) => {
 // Startup
 // ---------------------------------------------------------------------------
 async function startup() {
-  log(`prevu starting on port ${PORT}...`);
+  log(`shipyard starting on port ${PORT}...`);
 
   // Check liveness of existing previews, restart dead ones
   for (const [key, preview] of Object.entries(state.previews)) {

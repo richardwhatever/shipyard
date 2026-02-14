@@ -1,4 +1,4 @@
-# ⚡ prevu
+# ⚡ shipyard
 
 Auto-serve dev previews for default branches and open GitHub PRs. Zero dependencies, single Node.js file.
 
@@ -12,19 +12,19 @@ Auto-serve dev previews for default branches and open GitHub PRs. Zero dependenc
 ## Quick Start
 
 ```bash
-node prevu.js
+node shipyard.js
 # or with a custom port
-node prevu.js --port 9000
+node shipyard.js --port 9000
 ```
 
 Then open `http://localhost:8090` and click **Add Repo**.
 
 ## How It Works
 
-- **Config** stored at `~/.prevu/config.json`
-- **State** tracked at `~/.prevu/state.json`
-- **Workspaces** cloned to `~/.prevu/workspaces/`
-- **Logs** written to `~/.prevu/logs/`
+- **Config** stored at `~/.shipyard/config.json`
+- **State** tracked at `~/.shipyard/state.json`
+- **Workspaces** cloned to `~/.shipyard/workspaces/`
+- **Logs** written to `~/.shipyard/logs/`
 
 ### Port Convention
 
