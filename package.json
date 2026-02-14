@@ -1,0 +1,14 @@
+{
+  "name": "prevu",
+  "version": "0.1.0",
+  "description": "Auto-serve dev previews for main branches and open GitHub PRs",
+  "main": "prevu.js",
+  "bin": {
+    "prevu": "./prevu.js"
+  },
+  "scripts": {
+    "start": "node prevu.js"
+  },
+  "keywords": ["preview", "dev", "github", "pr"],
+  "license": "MIT"
+}
